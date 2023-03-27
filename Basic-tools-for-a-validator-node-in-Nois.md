@@ -10,7 +10,7 @@ To set environment variables replace your wallet and moniker < YOUR_WALLET_NAME>
 <pre>
 $MONIKER="NOIS_MONIKER"
 $CHAIN_ID="nois-testnet-004"
-
+</pre>
 
 <h4>Install go</h4>
 <pre>cd $HOME
