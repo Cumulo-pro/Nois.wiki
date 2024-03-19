@@ -3,7 +3,7 @@
 <table border="0" class="chainservice">
           <tr>
             <td class="enunc">RPC:</td>
-            <td><a href="https://rpc.nois.cumulo.org.es:443">https://rpc.nois.cumulo.org.es/:443</a> </td>
+            <td><a href="https://rpc.nois.cumulo.org.es:443">https://rpc.nois.cumulo.org.es:443</a> </td>
          </tr>
           <tr>
             <td class="enunc">API / REST:</td>
